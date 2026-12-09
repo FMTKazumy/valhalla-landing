@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Valhalla es un startup que audita la calidad y la seguridad del software de pymes latinoamericanas en Medellín.">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Valhalla - Auditing Software Quality and Security</title>
+</head>
+<body>
+
+  <!-- 1. Encabezado (#home) -->
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        Software <span class="brand-accent">Valhalla</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#home">Inicio</a>
+        <a href="#about">Nosotros</a>
+        <a href="#spaces">Espacios</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#testimonials">Opiniones</a>
+        <a href="#pricing">Precios</a>
+      </nav>
+
+      <details class="mobile-menu">
+        <summary class="menu-toggle">
+          <span aria-hidden="true">☰</span> Menú
+        </summary>
+        <nav class="mobile-nav" aria-label="Navegación móvil">
+          <a href="#home">Inicio</a>
+          <a href="#about">Nosotros</a>
+          <a href="#spaces">Espacios</a>
+          <a href="#faq">Preguntas</a>
+          <a href="#testimonials">Opiniones</a>
+          <a href="#pricing">Precios</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero-section">
+      <div class="container hero-content">
+        <h1 class="hero-title">
+          <span class="text-accent">Soluciones inteligentes para crecer</span> Tu negocio en línea
+        </h1>
+        <p class="hero-subtitle">
+          Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.
+        </p>
+
+        <form class="lead-form" action="#home">
+          <div class="input-group">
+            <label for="hero-email" class="visually-hidden">Correo electrónico</label>
+            <input type="email" id="hero-email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+            <span class="error-msg" aria-live="polite">Ingresa un correo electrónico válido</span>
+          </div>
+          <button type="submit" class="btn-primary">Suscribirme</button>
+        </form>
+      </div>
+    </section>
+
+   
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="section-tag">Nosotros</span>
+          <h2 class="section-title">El mejor lugar para auditar tu software</h2>
+          <p class="section-desc">
+            Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.
+          </p>
+          <a href="#services" class="btn-primary">Ver espacios <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="about-media">
+          <img src="img/persona-programando.jpg" alt="Persona programando" class="about-image"> 
+        </div>
+      </div>
+    </section>
+
+    
